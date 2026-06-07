@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+tests/
+test/
+config.yaml
+Dockerfile
+IMPLEMENTATION_PLAN.md
+main.py
+main-ark-text.py
