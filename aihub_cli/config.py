@@ -16,20 +16,20 @@ class Config:
     def validate(self):
         if not self.api_key:
             raise SystemExit(
-                "Missing local API key. Set api_key in the YAML config, "
-                "set AIHUB_API_KEY, or pass --api-key."
+                "Missing local API key. Fill in api_key in the YAML config, "
+                "remove the blank YAML field and set AIHUB_API_KEY, or pass --api-key."
             )
 
         if not self.ark_base_url:
             raise SystemExit(
-                "Missing Ark base URL. Set ark_base_url in the YAML config, "
-                "set ARK_BASE_URL, or pass --ark-base-url."
+                "Missing Ark base URL. Fill in ark_base_url in the YAML config, "
+                "remove the blank YAML field and set ARK_BASE_URL, or pass --ark-base-url."
             )
 
         if not self.ark_api_key:
             raise SystemExit(
-                "Missing Ark API key. Set ark_api_key in the YAML config, "
-                "set ARK_API_KEY, or pass --ark-api-key."
+                "Missing Ark API key. Fill in ark_api_key in the YAML config, "
+                "remove the blank YAML field and set ARK_API_KEY, or pass --ark-api-key."
             )
 
         if self.port <= 0 or self.port > 65535:
